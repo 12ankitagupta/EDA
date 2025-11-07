@@ -196,10 +196,20 @@ corr_value = master_df[["age", "annual_premium"]].corr().iloc[0,1]
 print(f"\nCorrelation between Age and Annual Premium: {corr_value:.5f}")
 
 # Interpret correlation
+
+
+
+
+
 if corr_value < -0.5:
     interpretation = "Strong Negative Relationship"
+
+
+
 elif corr_value > 0.5:
     interpretation = "Strong Positive Relationship"
+
+
 else:
     interpretation = "No Significant Relationship"
 
